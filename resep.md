@@ -12,3 +12,4 @@
 2. Goreng telur
 3. Masukkan nasi, aduk rata
 4. Tambahkan kecap, aduk lagi
+5. Sajikan selagi hangat
