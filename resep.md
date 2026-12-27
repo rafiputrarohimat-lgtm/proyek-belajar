@@ -5,6 +5,7 @@
 - Telur
 - Kecap manis
 - Bawang goreng (taburan)
+- Cabai rawit (buat versi pedas)
 
 ## Cara masak
 1. Panaskan minyak
