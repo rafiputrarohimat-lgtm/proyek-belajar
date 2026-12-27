@@ -1,0 +1,12 @@
+# Resep Nasi Goreng
+
+## Bahan
+- Nasi putih
+- Telur
+- Kecap manis
+
+## Cara masak
+1. Panaskan minyak
+2. Goreng telur
+3. Masukkan nasi, aduk rata
+4. Tambahkan kecap, aduk lagi

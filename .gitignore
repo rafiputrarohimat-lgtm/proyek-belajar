@@ -1,0 +1,4 @@
+# file rahasia / nggak perlu masuk repo
+.env
+*.log
+node_modules/
