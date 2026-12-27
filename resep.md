@@ -4,6 +4,7 @@
 - Nasi putih
 - Telur
 - Kecap manis
+- Bawang goreng (taburan)
 
 ## Cara masak
 1. Panaskan minyak
